@@ -1,0 +1,6 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 项目全局样式 */
+/* 如果需要额外的全局 CSS 样式，可以在此添加 */
